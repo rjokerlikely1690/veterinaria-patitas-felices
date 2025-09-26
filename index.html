@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veterinaria Patitas Felices</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🐾 Veterinaria Patitas Felices</h1>
+    <p>Cuidando a tus mascotas con amor y dedicación</p>
+  </header>
+
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#citas">Agendar Cita</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#ubicacion">Ubicación</a>
+  </nav>
+
+
+  <!-- Servicios -->
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="servicios">
+      <div class="card">
+        <h3>Consultas Médicas</h3>
+        <p>Atención profesional para perros, gatos y animales exóticos</p>
+      </div>
+      <div class="card">
+        <h3>Vacunación</h3>
+        <p>Protege a tu mascota con el calendario completo de vacunas</p>
+      </div>
+      <div class="card">
+        <h3>Baño y Peluquería</h3>
+        <p>Estética y bienestar con productos especiales para mascotas</p>
+      </div>
+      <div class="card">
+        <h3>Emergencias 24/7</h3>
+        <p>Estamos disponibles en todo momento para atender urgencias</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Citas -->
+  <section id="citas">
+    <h2>Agendar una Cita</h2>
+    <form>
+      <input type="text" placeholder="Nombre del dueño" required>
+      <input type="text" placeholder="Nombre de la mascota" required>
+      <select required>
+        <option value="">Selecciona un servicio</option>
+        <option>Consulta Médica</option>
+        <option>Vacunación</option>
+        <option>Baño y Peluquería</option>
+        <option>Emergencia</option>
+      </select>
+      <input type="date" required>
+      <input type="time" required>
+      <button type="submit">Reservar</button>
+    </form>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Escribe tu mensaje..." rows="4" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Ubicación -->
+  <section id="ubicacion">
+    <h2>Nuestra Ubicación</h2>
+    <p>Santiago</p>
+    <p>Región Metropolitana</p>
+    <a href="#">Cómo llegar</a>
+    <a href="#">Ampliar el mapa</a>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.1234567890!2d-70.1234567890!3d-33.1234567890!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDA3JzI0LjQiUyA3MMKwMDcnMjQuNCJX!5e0!3m2!1ses!2scl!4v1234567890123!5m2!1ses!2scl" allowfullscreen></iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Veterinaria Patitas Felices - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
